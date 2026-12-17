@@ -1,0 +1,3 @@
+Nom : Walid Ennaciri
+Role : Full Stack Developer
+Formation : DevOps.
