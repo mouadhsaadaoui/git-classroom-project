@@ -1,3 +1,1 @@
-# DevOps Team
-
-Projet collaboratif réalisé avec Git et GitHub.
+Update welcome message from sami
